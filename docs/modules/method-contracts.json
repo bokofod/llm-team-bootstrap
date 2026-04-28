@@ -1,0 +1,20 @@
+﻿{
+  "schema_version": "1.0",
+  "updated_at": "2026-04-28",
+  "source_of_truth": "docs/modules/method-contracts.md",
+  "contract_schema_fields": [
+    "id",
+    "signature",
+    "intent",
+    "inputs",
+    "outputs",
+    "state_reads",
+    "state_writes",
+    "side_effects",
+    "callers",
+    "callees",
+    "verification",
+    "last_reviewed"
+  ],
+  "contracts": []
+}
